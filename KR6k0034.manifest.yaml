@@ -1,0 +1,194 @@
+canonical_identifier: bkk:krp/KR6k0034/v1
+canonical_location: https://kanripo.org/bkk/KR6k0034/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 根本說一切有部百一羯磨
+  identifiers:
+    alt_id:
+    - T24n1453
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1453.xml
+    old_id: T24n1453
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 聖
+  label: 聖
+  source_xml_id: wit5
+- short: 聖乙
+  label: 聖乙
+  source_xml_id: wit6
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit8
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit7
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0034_000.yaml, hash: 'sha256:df5183faa931e0fea6b5419b79603287b33c73c846b07ab6649a26a27a8e813a'}
+  - {seq: 1, filename: KR6k0034_001.yaml, hash: 'sha256:672c09addc13747cf83cb4657f9151f57c306f2b7d404a8c321bbad2a394cc0f'}
+  - {seq: 2, filename: KR6k0034_002.yaml, hash: 'sha256:6c7374d665f27ea69b19f3b050abb9c2896e33f6e0793cda020ce16184990046'}
+  - {seq: 3, filename: KR6k0034_003.yaml, hash: 'sha256:f70b17b3dd47183a53bab4fdbf74d6c1a09b246a5c61211d900562ea26fa0191'}
+  - {seq: 4, filename: KR6k0034_004.yaml, hash: 'sha256:7dce9ee7cd331448f42a40aacb5abb81a62ef7e819eaab9a4f99a9c7ab683a33'}
+  - {seq: 5, filename: KR6k0034_005.yaml, hash: 'sha256:5e7f79c976c83ecb7a2b2359b77f0bfbfd0d3630ae75ac4db1fdada5ca6471a0'}
+  - {seq: 6, filename: KR6k0034_006.yaml, hash: 'sha256:e186a5d6dfbb635bf6d6973f0b75356f03f95f87979f3db3a06b477a6d7baa4d'}
+  - {seq: 7, filename: KR6k0034_007.yaml, hash: 'sha256:efcefba376c0905f644a918420d091c263d96fc632e49a2ed1142fdfc2e2c135'}
+  - {seq: 8, filename: KR6k0034_008.yaml, hash: 'sha256:e1ece2e8d8284f41e15376e0e3675006527f980d3789fa0f2fa83fa334ffa763'}
+  - {seq: 9, filename: KR6k0034_009.yaml, hash: 'sha256:29cd58e7ae1925ae73e0c0ee2c62055687a4d27e005a8cb0b0f5a33b742f03a4'}
+  - {seq: 10, filename: KR6k0034_010.yaml, hash: 'sha256:99d3d0628fe409b5321c52ba5bd9c94b675c7b4609b9da50bed3aad0d8f70d5e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0034_001.markers.yaml, hash: 'sha256:518537c68026b42995c739f3c80277bc9d3c5e6f18b4de3da8ecca55d1b43966'}
+  - {seq: 2, role: markers, filename: assets/KR6k0034_002.markers.yaml, hash: 'sha256:f05ccc46a6e42d6b1803392416878f216ef199bc968bc147e1607a9c96e88179'}
+  - {seq: 3, role: markers, filename: assets/KR6k0034_003.markers.yaml, hash: 'sha256:72c16245a91bef223bef0ff488626a79b3b6f4594aaad6e79eab327f5e08dfa7'}
+  - {seq: 4, role: markers, filename: assets/KR6k0034_004.markers.yaml, hash: 'sha256:cadebb3daa48b802c444db3c1fa474a1f56e281925195fbb57fd7a9f40cf0188'}
+  - {seq: 5, role: markers, filename: assets/KR6k0034_005.markers.yaml, hash: 'sha256:6fb1fffe53d7cf47945839932e57b26ca775029bebbb92e687a0202cb5bc8ebc'}
+  - {seq: 6, role: markers, filename: assets/KR6k0034_006.markers.yaml, hash: 'sha256:8af721cad83860db8a91445cdde1e0977567e1361ce19e1401f5fbb577ea7802'}
+  - {seq: 7, role: markers, filename: assets/KR6k0034_007.markers.yaml, hash: 'sha256:5c79dd2eec4a98dd03e366d7be484ce79e4b34c4c980c45d16cb2b887600ba5b'}
+  - {seq: 8, role: markers, filename: assets/KR6k0034_008.markers.yaml, hash: 'sha256:ec19c253a6cba4dcfe1405c4bc8db0e6f6db6d3881a6903c4b7cb6caac9ab0d8'}
+  - {seq: 9, role: markers, filename: assets/KR6k0034_009.markers.yaml, hash: 'sha256:8e02ef29f8f20b6ac354909243cf677f219af664b4d23615baab2265fd844873'}
+  - {seq: 10, role: markers, filename: assets/KR6k0034_010.markers.yaml, hash: 'sha256:8860e6f747718a9cb987ec320b7d5d6a983a7cb190a4fc6c14d928438eac2754'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0034_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5977
+  label: '根本說一切有部百一羯磨
+
+    卷第一'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0034_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 7931
+  label: '根本說一切有部百一羯磨
+
+    卷第二'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0034_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6107
+  label: '根本說一切有部百一羯磨
+
+    卷第三'
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0034_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 6138
+  label: '根本說一切有部百一羯磨
+
+    卷第四'
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0034_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 6650
+  label: '根本說一切有部百一羯磨
+
+    卷第五'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0034_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 5381
+  label: '根本說一切有部百一羯磨
+
+    卷第六'
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0034_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 6727
+  label: '根本說一切有部百一羯磨
+
+    卷第七'
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0034_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 6128
+  label: '根本說一切有部百一羯磨
+
+    卷第八'
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0034_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 6332
+  label: '根本說一切有部百一羯磨
+
+    卷第九'
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6k0034_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 5303
+  label: '根本說一切有部百一羯磨
+
+    卷第十'
+  type: juan
+  level: 1
+hash: sha256:404ed49def3b6c646c741026f60d87cb2e6cbcd97c6831957e8070bd1c5641af
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
